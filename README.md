@@ -1,8 +1,17 @@
 # SQL Trainer
 
-[![SQL tests](https://github.com/A160LKN/sql-trainer/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/A160LKN/sql-trainer/actions/workflows/tests.yml)
+[![SQL tests](https://github.com/A160LKN/sql-trainer/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/A160LKN/sql-trainer/actions/workflows/tests.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-3d5f8a)](LICENSE)
+
+[EN](README.en.md)
 
 Тренажёр SQL для тестировщика: учебная база интернет-магазина, 15 задач и автотесты, которые проверяют решения.
+
+## О проекте
+
+- **Назначение:** тренажёр SQL для тестировщика с автоматической проверкой.
+- **Какую задачу решает:** SQL для проверки данных нужно тренировать на реальных задачах с мгновенной проверкой результата.
+- **Для кого:** тестировщики, изучающие SQL.
+- **Статус:** завершён.
 
 ## Как это работает
 
@@ -55,3 +64,9 @@ python sql.py solutions/task_05.sql
 ├── sql.py                  — запуск любого запроса
 └── TASKS.md                — условия задач
 ```
+
+## Авторство и лицензия
+
+© 2026 Айбол Казбаев. Исходный код открыт по лицензии MIT ([LICENSE](LICENSE)): его можно использовать, изменять и распространять при сохранении уведомления об авторских правах. Название проекта и его оформление лицензией не передаются.
+
+Вопросы и предложения — [aibolkazbayev@gmail.com](mailto:aibolkazbayev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aibolkazbayev/). Об уязвимостях — по [политике безопасности](https://github.com/A160LKN/.github/blob/main/SECURITY.md).
